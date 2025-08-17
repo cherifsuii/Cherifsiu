@@ -1,0 +1,5 @@
+{
+  "name": "ENSTP AI Program Advisor",
+  "description": "An AI advisor that answers questions about ENSTP’s DIB vs DMS programs strictly using provided PDF content covering curriculum, tracks, internships, research labs, careers, and aptitude fit.",
+  "requestFramePermissions": []
+}
